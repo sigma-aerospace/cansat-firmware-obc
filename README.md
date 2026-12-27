@@ -9,7 +9,7 @@
 -->
 # 🚀 __Sigma Aerospace__
 
-Firmware de a bordo del satélite del proyecto CanSat 2026-2027 (CONAE). Contiene el código embebido de la computadora de vuelo, lectura y filtrado de sensores, gestión de energía, almacenamiento local y transmisión de telemetría durante el descenso.
+Firmware del proyecto CanSat 2026-2027 (CONAE). Contiene el código embebido de la computadora de vuelo, lectura y filtrado de sensores, gestión de energía, almacenamiento local y transmisión de telemetría durante el descenso.
 
 ## 🔌️ __Hardware & Setup__
 
